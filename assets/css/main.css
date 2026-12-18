@@ -873,3 +873,17 @@ body.rm .msg{opacity:1;transform:none}
   .chips2 b{font-size:1.5rem}
   .trust{max-width:calc(100vw - 2.5rem)}
 }
+
+/* featured sample video */
+.vfeat{display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:3rem;align-items:center;padding:2rem;margin-bottom:2.4rem;border-radius:36px}
+.vf-phone{position:relative;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#05080f;border:1px solid rgba(120,170,255,.28);box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 60px rgba(47,109,255,.18)}
+.vf-phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vf-copy{display:grid;gap:1.1rem;justify-items:start}
+.vf-copy h3{font-size:clamp(1.9rem,3.2vw,3rem);letter-spacing:-.045em;line-height:1}
+.vf-copy h3 em{color:var(--sky)}
+.vf-copy p{color:var(--muted);max-width:34rem}
+.vf-copy ul{display:grid;gap:.7rem;width:100%;max-width:34rem}
+.vf-copy li{display:flex;gap:.7rem;font-size:.98rem;padding-bottom:.7rem;border-bottom:1px solid var(--line)}
+.vf-copy li::before{content:'✦';color:var(--b3);font-size:.75rem;margin-top:.3rem}
+@media(max-width:800px){.vfeat{grid-template-columns:1fr;gap:1.6rem;padding:1.2rem;border-radius:28px}.vf-phone{max-width:300px;width:100%;margin:0 auto}}
+.vf-copy .link{white-space:nowrap;width:auto}
