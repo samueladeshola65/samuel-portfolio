@@ -16,7 +16,6 @@ window.SITE_DATA = {
     { name: 'GloxadX',              tag: 'Agency site · WordPress',      url: 'https://gloxadx.com',            img: '' },
     { name: 'Gloxad Academy',       tag: 'Training platform · WordPress', url: 'https://gloxadacademy.com.ng',   img: '' },
     { name: 'Chrisam Gardens',      tag: 'Landscaping · United Kingdom', url: 'https://chrisamgardens.co.uk',   img: '' },
-    { name: 'Marvin Strode Books',  tag: 'Author website',               url: 'https://marvinstrodebooks.com',  img: '' },
     { name: 'OPL Scholars',         tag: 'Advisory and consultancy',     url: 'https://oplscholars.com',        img: '' },
     { name: 'Propertiesology',      tag: 'Real estate',                  url: 'https://propertiesology.com',    img: '' },
     { name: 'Toronto Move',         tag: 'Moving and logistics',         url: 'https://toronto-move.com',       img: '' },

@@ -28,9 +28,8 @@ const shot=u=>'https://s0.wp.com/mshots/v1/'+encodeURIComponent(u)+'?w=1400&h=90
 const WORK=[
  {c:'GloxadX',t:'An agency that looks like <em>its future.</em>',tags:['Agency','WordPress','AI'],yr:'2025',url:'https://gloxadx.com',m:[['90+','Clients served'],['5','Sectors covered']]},
  {c:'Gloxad Academy',t:'Funnels that screen <em>thousands.</em>',tags:['EdTech','Funnels','Forms'],yr:'2026',url:'https://gloxadacademy.com.ng',m:[['1,350','Applicants screened'],['70','Admitted']]},
- {c:'Chrisam Gardens',t:'Fences found by <em>the right</em> customers.',tags:['Landing page','Google Ads','UK'],yr:'2026',url:'https://chrisamgardens.co.uk',m:[['Live','Conversion tracking'],['Fixed','Google policy appeal']]},
- {c:'Marvin Strode Books',t:'A memoir that <em>finds</em> its readers.',tags:['WordPress','Lead capture','Author'],yr:'2026',url:'https://marvinstrodebooks.com',m:[['Auto','Chapter One PDF on signup'],['Book Buzz','Media client work']]}
-];
+ {c:'Chrisam Gardens',t:'Fences found by <em>the right</em> customers.',tags:['Landing page','Google Ads','UK'],yr:'2026',url:'https://chrisamgardens.co.uk',m:[['Live','Conversion tracking'],['Fixed','Google policy appeal']]}
+ ];
 const MORE=[
  {t:'OPL Scholars',s:'Research site',url:'https://oplscholars.com'},
  {t:'Propertiesology',s:'Real estate',url:'https://propertiesology.com'},
@@ -47,11 +46,11 @@ const LOGOS=[
  ['PTstores','l3','<path d="M4 8h16l-1.5 11h-13zM8 8a4 4 0 0 1 8 0" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
  ['Chrisam Gardens','l2','<path d="M12 21V9M12 12c-4 0-6-2-6-6 4 0 6 2 6 6zM12 14c4 0 6-2 6-6-4 0-6 2-6 6z" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
  ['OPL Scholars','l1','<path d="M2 9l10-5 10 5-10 5zM6 11.500V16c3 2.500 9 2.500 12 0v-4.500" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
- ['Book Buzz','l3','<path d="M4 5h7a2 2 0 0 1 1 .5A2 2 0 0 1 13 5h7v14h-7a2 2 0 0 0-1 .5 2 2 0 0 0-1-.5H4z M12 5.500v14" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
  ['Fadallah','l1','<path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-4 3-6 6-10z" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
- ['Marvin Strode','l2','<path d="M5 19 12 5l7 14M8.500 14h7" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
  ['H Chicken','l3','<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.6" opacity=".5"/>'],
  ['Propertiesology','l1','<path d="M3 11 12 4l9 7v9H3zM9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
+ ['Clearview Legal','l1','<path d="M12 3v18M5 7h14M5 7l-2 6a3 3 0 0 0 6 0zM19 7l-2 6a3 3 0 0 0 6 0z" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
+ ['Moisturex','l2','<path d="M12 3c3 4 6 6.500 6 10.500a6 6 0 0 1-12 0C6 9.500 9 7 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/>'],
  ['Toronto Move','l2','<path d="M3 8h11v9H3zM14 11h4l3 3v3h-7zM7 19.500a1.500 1.500 0 1 0 .01 0M17 19.500a1.500 1.500 0 1 0 .01 0" fill="none" stroke="currentColor" stroke-width="1.6"/>']
 ];
 const PROG=[
