@@ -858,3 +858,18 @@ body.rm .msg{opacity:1;transform:none}
 .ctrl-grid p{font-size:.92rem;color:var(--muted)}
 @media (max-width:1000px){.ps{grid-template-columns:1fr 1fr}.ps>*:nth-child(3){border-left:0}.ps>*:nth-child(n+3){border-top:1px solid var(--line)}.ctrl-grid{grid-template-columns:1fr 1fr}.pstrip{margin-top:0}}
 @media (max-width:600px){.ps>*{padding:1.2rem 1.1rem}.ctrl-grid{grid-template-columns:1fr}}
+
+/* logo wall and trust card, small screens */
+@media(max-width:700px){
+  .logos{grid-template-columns:repeat(2,minmax(0,1fr));border-radius:24px}
+  .logos>div{padding:1.5rem .8rem;min-height:116px;flex-direction:column;gap:.6rem;text-align:center;min-width:0}
+  .logos svg{width:28px;height:28px}
+  .logos .nm{font-size:1.05rem;line-height:1.15;overflow-wrap:anywhere}
+  .logos .l2{font-size:1.25rem}
+  .logos .l3{font-size:.78rem;letter-spacing:.2em}
+  .logos .next .pl{width:36px;height:36px;font-size:1.1rem}
+  .logos .next b{font-size:.95rem}
+  .chips2 .glass{min-width:0;flex:1 1 calc(50% - .5rem);padding:.9rem 1rem}
+  .chips2 b{font-size:1.5rem}
+  .trust{max-width:calc(100vw - 2.5rem)}
+}
